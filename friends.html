@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#edf5f5" />
+    <title>友情链接 · pluto的小网站</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- 顶部固定导航 -->
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="mobile-bar">
+          <a class="mobile-brand" href="index.html">
+            <span class="mobile-brand-mark">P</span>
+            <span>pluto的小网站</span>
+          </a>
+          <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="mobile-nav">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <nav class="site-nav" aria-label="顶部导航">
+          <a href="index.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            介绍
+          </a>
+          <a href="about.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            关于我
+          </a>
+          <a href="social.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            社交账号
+          </a>
+          <a class="active" href="friends.html" aria-current="page">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+            友情链接
+          </a>
+        </nav>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="移动端导航">
+        <a href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          介绍
+        </a>
+        <a href="about.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          关于我
+        </a>
+        <a href="social.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+          社交账号
+        </a>
+        <a class="active" href="friends.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+          友情链接
+        </a>
+      </nav>
+    </header>
+
+    <!-- 标题区：背景图片 + 白色标题 -->
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>pluto的小网站</h1>
+        <p class="hero-subtitle">欢迎来到我的个人博客</p>
+      </div>
+    </section>
+
+    <div class="layout">
+      <!-- 左侧：头像资料卡 + 页面导航 -->
+      <aside class="sidebar">
+        <div class="profile-card">
+          <img class="profile-avatar" src="2090557002-1182175749.suf.jpg" alt="头像" width="100" height="100">
+          <p class="profile-name">pluto</p>
+          <p class="profile-bio">神秘</p>
+
+          <div class="sidebar-social">
+            <a class="social-icon icon-bilibili" href="social.html" aria-label="哔哩哔哩" title="哔哩哔哩">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="7" width="18" height="12" rx="3"></rect>
+                <path d="M7 3l3 4M17 3l-3 4"></path>
+                <line x1="8" y1="12" x2="8" y2="14"></line>
+                <line x1="16" y1="12" x2="16" y2="14"></line>
+              </svg>
+            </a>
+            <a class="social-icon icon-douyin" href="social.html" aria-label="抖音" title="抖音">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 4v10a4 4 0 1 1-3-3.87"></path>
+                <path d="M14 4c0 2.5 2 4.5 4.5 4.5"></path>
+              </svg>
+            </a>
+          </div>
+
+          <nav class="side-nav" aria-label="页面导航">
+            <a class="side-link" href="index.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+              介绍
+            </a>
+            <a class="side-link" href="about.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              关于我
+            </a>
+            <a class="side-link" href="social.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+              社交账号
+            </a>
+            <a class="side-link active" href="friends.html" aria-current="page">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+              友情链接
+            </a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- 右侧：友情链接 -->
+      <main class="content">
+        <section class="article-card">
+          <div class="post-meta">
+            <span class="meta-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+              友链
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              pluto
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+              <span class="word-count">0</span> 字
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              约 <span class="read-time">1</span> 分钟
+            </span>
+          </div>
+          <h2 class="post-title">友情链接</h2>
+          <div class="post-body">
+            <ul class="friend-list">
+              <li>
+                <a href="https://moanjinhuan.top/" target="_blank" rel="noopener">东方画画自律大手子</a>
+                <span class="friend-url-text">https://moanjinhuan.top/</span>
+              </li>
+              <li>
+                <a href="https://testuser.top/" target="_blank" rel="noopener">音游100级大手子</a>
+                <span class="friend-url-text">https://testuser.top/</span>
+              </li>
+              <li>
+                <a href="https://whalefall-prog.github.io/" target="_blank" rel="noopener">代码大手子</a>
+                <span class="friend-url-text">https://whalefall-prog.github.io/</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      (function () {
+        // 移动端下拉导航
+        var toggle = document.querySelector(".nav-toggle");
+        var mobileNav = document.getElementById("mobile-nav");
+
+        if (toggle && mobileNav) {
+          toggle.addEventListener("click", function () {
+            var open = mobileNav.classList.toggle("open");
+            toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          });
+
+          mobileNav.addEventListener("click", function (e) {
+            if (e.target.closest("a")) {
+              mobileNav.classList.remove("open");
+              toggle.setAttribute("aria-expanded", "false");
+            }
+          });
+
+          window.addEventListener("resize", function () {
+            if (window.innerWidth > 767) {
+              mobileNav.classList.remove("open");
+              toggle.setAttribute("aria-expanded", "false");
+            }
+          });
+        }
+
+        // 自动统计正文的字数与预计阅读时长
+        Array.prototype.forEach.call(document.querySelectorAll(".article-card"), function (card) {
+          var body = card.querySelector(".post-body");
+          if (!body) return;
+          var count = (body.innerText || body.textContent || "").replace(/\s+/g, "").length;
+          var minutes = Math.max(1, Math.ceil(count / 300));
+          var wc = card.querySelector(".word-count");
+          var rt = card.querySelector(".read-time");
+          if (wc) wc.textContent = count;
+          if (rt) rt.textContent = minutes;
+        });
+      })();
+    </script>
+
+  </body>
+</html>
